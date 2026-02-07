@@ -1,0 +1,14 @@
+small_gicp_localization_node:
+  ros__parameters:
+    tf_mode: 0
+    map_frame: "map"
+    odom_frame: "odom"
+    base_frame: "base_link"
+    pcd_path: "/home/huahua/project/unitree_study_ws/src/small_gicp_localization/pcd/scans.pcd" 
+    input_pointcloud_topic: "/livox/lidar" 
+    initial_pose_topic: "/initialpose" 
+    # small_gicp核心参数 
+    num_threads: 4                    # 线程数
+    downsample_resolution: 0.5        # 下采样分辨率
+    num_neighbors: 5                  # 搜索近邻数
+    max_correspondence_distance: 1.0  # 最大匹配距离
